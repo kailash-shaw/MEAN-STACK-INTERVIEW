@@ -4,13 +4,17 @@
 ---
 <p>
 
-- Thank you all for giving me the opportunity to introduce myself.  
-- Hello everyone, my name is `Kailash Shaw`. 
-- I am a `Senior Full Stack Developer` with over 9 years of experience in web development.  
-- For the past 6 years, I have specialized as a `Backend Developer`, focusing on building `Node.js microservices` and developing complex web applications.  
-- I have extensive experience in designing RESTful APIs, optimizing database performance.
-- I am passionate about solving complex problems and continuously learning new technologies to stay ahead in this ever-evolving field.
-- I am excited about the opportunity to contribute my expertise to your team and look forward to discussing how I can add value to your organization.
+- Hi, my name is Kailash Shaw. I am a Senior Full Stack Engineer. I live in Kolkata. I have more than 10 years of experience. I build web and software systems for companies in logistics, finance, and healthcare.
+
+- I mainly work with Node.js, NestJS, and React. I also have good experience with cloud systems like AWS.
+
+- In my last job at Skilligent, I built a logistics platform. This made deliveries 35% faster and improved the system's speed by 40%.
+
+- Before that, at Karmick Solutions, I worked on a healthcare platform for the UK called Oak Tree Connect. It ran smoothly 99.9% of the time.
+
+- I also help train junior engineers and work closely with the product team to plan new features.
+
+- I am excited about this role because it matches my skills in building strong and reliable systems
 
 </p>
 
