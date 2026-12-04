@@ -1,10 +1,8 @@
-<div align="center">
+<div align="left">
 
 <h1>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2600&pause=700&color=58A6FF&center=true&vCenter=true&width=850&lines=KAILASH+SHAW%3BSenior+Full+Stack+Software+Engineer%3BAI-Enhanced+Development%3BNode.js+%E2%80%A2+React+%E2%80%A2+TypeScript+%E2%80%A2+Laravel+%E2%80%A2+PHP+%E2%80%A2+AWS" alt="Kailash Shaw — Senior Full Stack Software Engineer">
 </h1>
-
----
 
 ## About me
 
@@ -36,7 +34,7 @@ correctness.
 
 ### 🎨 Frontend & UI
 
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white) ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white) ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vuedotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white) ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white) 
 
 ---
 
@@ -80,11 +78,14 @@ AI-enabled platform using **Laravel and MySQL**.
 
 ## Experience
 
-- **Senior Full Stack Engineer — Skilligent** · Feb 2026–Jun 2026Logistics and compliance SaaS; NestJS, React, TypeScript, AWS, MySQL, Redis, BullMQ.
-- **Senior Programmer — raProcure Pvt. Ltd.** · Apr 2025–Jan 2026AI-enabled B2B procurement; Laravel, Vue.js, Tailwind CSS, MySQL.
-- **Senior Programmer — Karmick Solutions Pvt. Ltd.** · May 2017–Mar 2025Enterprise healthcare, fintech, SaaS, and e-commerce.
+- **Senior Full Stack Engineer — Skilligent** · Feb 2026–Jun 2026 
+  `Logistics and compliance SaaS; NestJS, React, TypeScript, AWS, MySQL, Redis, BullMQ.`
+- **Senior Programmer — raProcure Pvt. Ltd.** · Apr 2025–Jan 2026 
+  `AI-enabled B2B procurement; Laravel, Vue.js, Tailwind CSS, MySQL.`
+- **Senior Programmer — Karmick Solutions Pvt. Ltd.** · May 2017–Mar 2025 
+   `Enterprise healthcare, fintech, SaaS, and e-commerce.`
 - **Web Developer — Webospite** · Mar 2015–Apr 2017
-  Web applications, dashboards, and third-party integrations.
+  `Web applications, dashboards, and third-party integrations.`
 
 ## A little more
 
